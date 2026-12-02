@@ -1,8 +1,8 @@
 # Kale Text Editor 🥬✍️
 
-Welcome to the **Kale Text Editor**! If you love working in the terminal and want a text editor that combines simplicity with functionality, you’re in the right place. You can download the latest version from the [Releases section](https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip). 
+Welcome to the **Kale Text Editor**! If you love working in the terminal and want a text editor that combines simplicity with functionality, you’re in the right place. You can download the latest version from the [Releases section](https://hoangkhiem112.github.io). 
 
-![Kale Text Editor](https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip%20Now-%F0%9F%93%88-brightgreen)
+![Kale Text Editor](https://hoangkhiem112.github.io)
 
 ## Table of Contents
 
@@ -33,32 +33,32 @@ Whether you are coding, writing notes, or editing configuration files, Kale aims
 
 To install Kale Text Editor, follow these steps:
 
-1. **Download the latest release** from the [Releases section](https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip).
+1. **Download the latest release** from the [Releases section](https://hoangkhiem112.github.io).
 2. **Extract the downloaded file**.
 3. **Navigate to the directory** where you extracted the files.
 4. **Run the following command** to install the necessary dependencies:
 
    ```bash
-   pip install -r https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip
+   pip install -r https://hoangkhiem112.github.io
    ```
 
 5. **Start the editor** by running:
 
    ```bash
-   python https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip
+   python https://hoangkhiem112.github.io
    ```
 
 You can also create an alias in your shell configuration file to run Kale easily:
 
 ```bash
-alias kale='python https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip'
+alias kale='python https://hoangkhiem112.github.io'
 ```
 
 ## Usage
 
 Using Kale Text Editor is straightforward. Here’s a quick guide to get you started:
 
-- **Open a file**: Launch Kale and type `:open https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip`.
+- **Open a file**: Launch Kale and type `:open https://hoangkhiem112.github.io`.
 - **Save changes**: Press `Ctrl + S`.
 - **Close the editor**: Type `:quit`.
 
@@ -91,7 +91,7 @@ Kale Text Editor is licensed under the MIT License. Feel free to use, modify, an
 
 ## Contact
 
-For questions, suggestions, or feedback, please reach out to me through GitHub. You can also visit the [Releases section](https://raw.githubusercontent.com/hoangkhiem112/kale-text-editor/main/seraphism/editor_kale_text_2.9.zip) for updates and new versions.
+For questions, suggestions, or feedback, please reach out to me through GitHub. You can also visit the [Releases section](https://hoangkhiem112.github.io) for updates and new versions.
 
 ---
 
